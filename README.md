@@ -27,6 +27,24 @@ python figure-1/surviving_children_vs_mortality_data.py FOLDER
 
 Surviving children per woman is the total fertility rate times the chance of surviving from birth to age 30 at 2023 death rates. Each script's header gives the details.
 
-## Source
+## Appendix A: sensitivity of the calibration
+
+In `appendix-a/`:
+
+| File | Contents |
+|---|---|
+| `model.py` | The Section 2 model: baseline inputs, ranges, and the solver for γ, θ and fertility today |
+| `table_a1.py` | Prints Table A1 and the other numbers in Sections A.1 and A.2 |
+| `figure_a1.py` | Draws Figure A1, one input at a time |
+| `figure_a2.py` | Draws Figure A2, γ against the time cost of children |
+| `random_draws.py` | Prints the results in Section A.3, all inputs drawn at random |
+
+These scripts need no data files. Run each one directly, for example:
+
+```
+python appendix-a/table_a1.py
+```
+
+## Source for Figure 1
 
 United Nations, Department of Economic and Social Affairs, Population Division, *World Population Prospects 2024*. The CSV is computed from these data.
